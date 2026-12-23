@@ -1,62 +1,33 @@
-
-// =====================================================
-// RGUKT CAMPUS CANTEEN
-// INTERACTIVE JAVASCRIPT LAB - TASK 03
-// =====================================================
-
-
-// =====================================================
-// MODULE 1: VARIABLES AND SCOPE
-// =====================================================
-
-// Global scope
 var collegeName = "RGUKT";
 let studentName = "Student";
 const canteenName = "RGUKT Campus Canteen";
 const gst = 5;
-
 let quantity = 2;
 quantity = 3;
-
 console.log("College:", collegeName);
 console.log("Canteen:", canteenName);
 console.log("Quantity:", quantity);
-
-
-// Function scope
 function display() {
     var message = "This is function scope";
     console.log(message);
 }
-
-
-// Block scope
 function blockScopeDemo() {
     if (true) {
         let discount = 50;
         const blockMessage = "This is block scope";
-
         console.log(discount);
         console.log(blockMessage);
     }
 }
-
-
-// Lexical scope
 function outerFunction() {
     let total = 500;
 
     function innerFunction() {
         console.log("Lexical Scope:", total);
     }
-
     innerFunction();
 }
-
-
-// Variables button
 const scopeBtn = document.getElementById("scopeBtn");
-
 if (scopeBtn) {
     scopeBtn.addEventListener("click", function() {
 
@@ -121,45 +92,30 @@ function calculateTotal(price, quantity) {
 function showFunctionOutput(message) {
     document.getElementById("functionOutput").textContent = message;
 }
-
-
-// Function declaration button
 document.getElementById("declarationBtn")
     .addEventListener("click", function() {
 
         showFunctionOutput(welcome());
 
     });
-
-
-// Function expression button
 document.getElementById("expressionBtn")
     .addEventListener("click", function() {
 
         showFunctionOutput(expressionFunction());
 
     });
-
-
-// Arrow function button
 document.getElementById("arrowBtn")
     .addEventListener("click", function() {
 
         showFunctionOutput(arrowFunction());
 
     });
-
-
-// Anonymous function button
 document.getElementById("anonymousBtn")
     .addEventListener("click", function() {
 
         showFunctionOutput(anonymousFunction());
 
     });
-
-
-// IIFE button
 document.getElementById("iifeBtn")
     .addEventListener("click", function() {
 
@@ -170,18 +126,12 @@ document.getElementById("iifeBtn")
         })();
 
     });
-
-
-// Parameters button
 document.getElementById("parameterBtn")
     .addEventListener("click", function() {
 
         showFunctionOutput(greetStudent(studentName));
 
     });
-
-
-// Return button
 document.getElementById("returnBtn")
     .addEventListener("click", function() {
 
@@ -190,14 +140,6 @@ document.getElementById("returnBtn")
         showFunctionOutput("Total Amount: ₹" + result);
 
     });
-
-
-// =====================================================
-// MODULE 3: JAVASCRIPT EVENTS
-// =====================================================
-
-
-// MOUSE EVENTS
 
 const mouseBtn = document.getElementById("mouseBtn");
 const mouseOutput = document.getElementById("mouseOutput");
@@ -229,9 +171,6 @@ mouseBtn.addEventListener("mouseup", function() {
 mouseBtn.addEventListener("mousemove", function() {
     console.log("Mouse Move Event");
 });
-
-
-// KEYBOARD EVENTS
 
 const keyboardInput = document.getElementById("keyboardInput");
 const keyboardOutput = document.getElementById("keyboardOutput");

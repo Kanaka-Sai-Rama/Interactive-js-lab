@@ -1,425 +1,257 @@
 
-/* =========================================
-   GENERAL SETTINGS
-========================================= */
+/* GENERAL STYLING */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f7fb;
-    color: #333;
-    line-height: 1.6;
+    background-color: #FFF8F1;
+    color: #49372F;
 }
 
-
-/* =========================================
-   HEADER
-========================================= */
+/* HEADER */
 
 header {
-    background: linear-gradient(135deg, #302b63, #24243e);
+    background-color: #A6533D;
     color: white;
     text-align: center;
-    padding: 25px 15px;
+    padding: 25px;
 }
 
 header h1 {
-    font-size: 35px;
-    margin-bottom: 5px;
+    font-size: 32px;
 }
 
-header p {
-    color: #ddd;
-    margin-bottom: 20px;
-}
-
-
-/* =========================================
-   NAVIGATION
-========================================= */
-
-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 9px 14px;
-    border-radius: 20px;
-    transition: 0.3s;
-    font-size: 14px;
-}
-
-nav a:hover {
-    background-color: #ff9800;
-    color: white;
-}
-
-
-/* =========================================
-   HOME SECTION
-========================================= */
+/* HERO SECTION */
 
 .hero {
+    background: linear-gradient(135deg, #F3C6A8, #D98F72);
+    color: #633C30;
     text-align: center;
-    padding: 100px 20px;
-    background: linear-gradient(135deg, #667eea, #764ba2);
-    color: white;
+    padding: 70px 20px;
+    position: relative;
+    overflow: hidden;
 }
 
 .hero h2 {
-    font-size: 38px;
+    font-size: 32px;
     margin-bottom: 15px;
 }
 
 .hero p {
     font-size: 18px;
-    margin-bottom: 30px;
 }
 
-.main-btn {
-    display: inline-block;
-    background-color: #ff9800;
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 25px;
-    font-weight: bold;
-    transition: 0.3s;
-}
+/* SEARCH BOX */
 
-.main-btn:hover {
-    background-color: #e68900;
-    transform: scale(1.05);
-}
-
-
-/* =========================================
-   COMMON SECTIONS
-========================================= */
-
-.section {
-    padding: 65px 8%;
-    text-align: center;
-}
-
-.section h2 {
-    color: #302b63;
-    font-size: 28px;
-    margin-bottom: 15px;
-}
-
-.section > p {
-    margin-bottom: 25px;
-    color: #666;
-}
-
-.section h3 {
-    margin: 15px 0;
-}
-
-
-/* =========================================
-   CARDS
-========================================= */
-
-.cards {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 22px;
-    margin: 30px 0;
-}
-
-.card {
-    background-color: white;
-    width: 260px;
-    padding: 25px 18px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-
-.card h3 {
-    color: #764ba2;
-}
-
-.card p {
-    color: #666;
-    font-size: 14px;
-    margin: 12px 0;
-}
-
-
-/* =========================================
-   BUTTONS
-========================================= */
-
-button {
-    background-color: #5145a5;
-    color: white;
-    border: none;
-    padding: 11px 20px;
-    border-radius: 7px;
-    cursor: pointer;
-    margin: 7px;
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-button:hover {
-    background-color: #ff9800;
-    transform: scale(1.04);
-}
-
-
-/* =========================================
-   INPUT FIELDS
-========================================= */
-
-input {
+#searchFood {
+    display: block;
     width: 80%;
     max-width: 450px;
+    margin: 25px auto;
     padding: 13px;
-    border: 1px solid #ccc;
-    border-radius: 7px;
+    border: 2px solid #E8B49A;
+    border-radius: 25px;
     outline: none;
-    margin: 12px;
-    font-size: 15px;
+    font-size: 16px;
+    background-color: white;
 }
 
-input:focus {
-    border-color: #764ba2;
-    box-shadow: 0 0 5px rgba(118, 75, 162, 0.3);
+/* FOOD SECTION */
+
+.food-section {
+    padding: 40px 6%;
 }
 
-
-/* =========================================
-   OUTPUT
-========================================= */
-
-.output {
-    color: #176b42;
-    font-weight: bold;
-    margin: 15px;
-    min-height: 20px;
+.food-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #A6533D;
 }
 
-
-/* =========================================
-   FOOD MENU
-========================================= */
-
-#menu {
-    background-color: #eef0fa;
-}
+/* FOOD GRID */
 
 .food-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 22px;
-    margin: 35px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
+/* FOOD CARDS */
+
 .food-card {
-    background-color: white;
-    width: 220px;
-    padding: 22px 15px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(150, 85, 60, 0.12);
     transition: 0.3s;
 }
 
 .food-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(150, 85, 60, 0.2);
 }
 
-.food-icon {
-    font-size: 55px;
-    margin-bottom: 10px;
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
 .food-card h3 {
-    color: #302b63;
+    margin: 15px 0 8px;
+    color: #A6533D;
 }
 
 .food-card p {
-    color: #e67e22;
-    font-weight: bold;
-    margin: 10px;
+    margin-bottom: 12px;
 }
 
+/* BUTTONS */
 
-/* =========================================
-   SHOPPING CART
-========================================= */
+button {
+    background-color: #C46D50;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 22px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #984C38;
+}
+
+/* CART SECTION */
+
+#cartItems {
+    background-color: #FCEBDD;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
 
 .cart-section {
-    background-color: white;
-    max-width: 850px;
-    margin: 40px auto;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    padding: 30px 6%;
 }
 
 .cart-section h2 {
-    color: #302b63;
+    color: #A6533D;
     margin-bottom: 20px;
 }
 
-#cartItems {
-    text-align: left;
-}
+/* BILL DETAILS */
 
-.cart-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    border-bottom: 1px solid #ddd;
-    padding: 15px 5px;
-}
-
-.cart-item h4 {
-    color: #333;
-    flex: 1;
-}
-
-.cart-item button {
-    padding: 6px 12px;
-    margin: 3px;
-}
-
-.cart-item .remove-btn {
-    background-color: #dc3545;
-}
-
-.cart-item .remove-btn:hover {
-    background-color: #b52a37;
-}
-
-
-/* =========================================
-   BILL
-========================================= */
-
-.bill {
-    text-align: right;
-    border-top: 2px solid #ddd;
-    margin-top: 25px;
-    padding-top: 20px;
-}
-
-.bill p {
-    margin: 10px;
-    font-size: 16px;
-}
-
-.bill h3 {
-    color: #16834b;
-    font-size: 23px;
-    margin-top: 15px;
-}
-
-#placeOrderBtn {
-    background-color: #16834b;
-    padding: 13px 30px;
-    font-size: 16px;
+.bill-details {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 15px;
     margin-top: 20px;
+    line-height: 2;
 }
 
-#placeOrderBtn:hover {
-    background-color: #106337;
+/* ORDER MESSAGE */
+
+#orderOutput {
+    margin-top: 15px;
+    color: #A6533D;
+    font-weight: bold;
 }
 
+/* POPUP OVERLAY */
 
-/* =========================================
-   FOOTER
-========================================= */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(60, 35, 25, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup-overlay[hidden] {
+    display: none;
+}
+
+/* POPUP BOX */
+
+.popup-box {
+    background: #FFFFFF;
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(80, 45, 30, 0.2);
+    animation: popupAppear 0.3s ease;
+}
+
+.popup-box h2 {
+    color: #A6533D;
+    margin-bottom: 15px;
+}
+
+.popup-box p {
+    margin-bottom: 20px;
+}
+
+.popup-close {
+    float: right;
+    background: transparent;
+    color: #A6533D;
+    font-size: 25px;
+    padding: 0 5px;
+}
+
+@keyframes popupAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* FOOTER */
 
 footer {
-    background-color: #24243e;
+    background-color: #A6533D;
     color: white;
     text-align: center;
-    padding: 30px 15px;
+    padding: 20px;
+    margin-top: 40px;
 }
 
-footer p {
-    color: #ccc;
-    font-size: 14px;
-    margin: 5px;
-}
-
-
-/* =========================================
-   RESPONSIVE DESIGN
-========================================= */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 768px) {
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
 
-    header h1 {
-        font-size: 27px;
+@media (max-width: 500px) {
+    .food-container {
+        grid-template-columns: 1fr;
     }
 
     .hero h2 {
-        font-size: 28px;
+        font-size: 25px;
     }
 
-    .section {
-        padding: 45px 5%;
-    }
-
-    nav {
-        gap: 5px;
-    }
-
-    nav a {
-        font-size: 12px;
-        padding: 8px;
-    }
-
-    .card {
-        width: 100%;
-    }
-
-    .food-card {
-        width: 100%;
-        max-width: 300px;
-    }
-
-    .cart-section {
-        padding: 18px;
-    }
-
-    .bill {
-        text-align: center;
-    }
-
-    .cart-item {
-        justify-content: center;
-        text-align: center;
-    }
-
-    .cart-item h4 {
-        flex-basis: 100%;
+    header h1 {
+        font-size: 25px;
     }
 }
